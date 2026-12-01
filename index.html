@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GACHA — Anime Parkour 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+
+<div id="progress"><i id="bar"></i></div>
+
+<div id="hud">
+  <div class="brand">GACHA <span>ANIME PARKOUR</span></div>
+  <div class="stats">
+    <span id="levelName">Màn 1: Đảo Xanh</span>
+    <span class="timerBox"><b id="timer">0.0</b>s</span>
+    <span id="stars" aria-label="Sao đã nhặt"><i class="st">★</i><i class="st">★</i><i class="st">★</i></span>
+  </div>
+</div>
+
+<div id="toast"></div>
+<div id="controls">WASD / ←↑↓→ di chuyển &nbsp; Space nhảy (giữ để nhảy cao) &nbsp; R hồi sinh &nbsp; Esc tạm dừng &nbsp; M tắt âm</div>
+
+<div id="overlay">
+  <div class="panel">
+    <h1 id="menuTitle">GACHA<br><em>ANIME PARKOUR</em></h1>
+    <p id="menuText">Bước vào thế giới GACHA! Vượt đảo nổi, thu thập tinh tú và chinh phục 8 thế giới anime.</p>
+    <div id="levels"></div>
+    <div class="actions">
+      <button id="primary">Bắt đầu chơi ▶</button>
+      <button id="secondary" class="hidden">Chơi lại màn</button>
+    </div>
+    <p class="hint">GACHA • ULTRA GRAPHICS • Anime 3D</p>
+  </div>
+</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
